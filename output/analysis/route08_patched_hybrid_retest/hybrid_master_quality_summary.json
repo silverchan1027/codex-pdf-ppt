@@ -1,0 +1,21 @@
+{
+  "route_id": "241397007",
+  "official_shape_points": 492,
+  "resampled_points": 1846,
+  "hybrid_occurrences": 368,
+  "ktdb_reference_occurrences": 363,
+  "approved_gpkg_reference_occurrences": 135,
+  "full_shp_reference_occurrences": 228,
+  "virtual_gap_occurrences": 5,
+  "virtual_gap_total_m": 275.22999999999956,
+  "official_shape_length_m": 18445.23033941058,
+  "hybrid_master_length_m": 18445.23,
+  "length_difference_m": -0.0003394105806364678,
+  "official_stops": 56,
+  "positive_legs": 55,
+  "max_stop_snap_distance_m": 29.703815338568674,
+  "stops_within_30m": 56,
+  "status": "DIAGNOSTIC_HYBRID_MANUAL_REVIEW_REQUIRED",
+  "fare_ready": false,
+  "bms_distance_used_for_selection": false
+}

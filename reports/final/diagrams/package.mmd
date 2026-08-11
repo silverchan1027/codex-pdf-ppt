@@ -1,0 +1,22 @@
+flowchart TB
+    subgraph src
+      config[config.py]
+      load[load_data.py]
+      main[main.py]
+      matcher[matcher.py]
+      graph[graph_builder.py]
+      path[shortest_path.py]
+      compare[distance_comparison.py]
+      export[path_export.py]
+      map[map_visualizer.py]
+      viz[path_visualizer.py]
+    end
+    config --> load
+    load --> main
+    matcher --> main
+    graph --> main
+    path --> main
+    compare --> main
+    export --> main
+    viz --> map
+    map --> main

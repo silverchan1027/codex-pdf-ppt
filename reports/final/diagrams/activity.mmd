@@ -1,0 +1,14 @@
+flowchart TD
+    S([Start]) --> L[Load BMS and KTDB data]
+    L --> R[Select route and consecutive stops]
+    R --> M[Match each stop to nearest KTDB Link]
+    M --> P[Create Projection Point on Link]
+    P --> G[Build Link graph]
+    G --> C{Same Link?}
+    C -- Yes --> I[Use internal projected distance]
+    C -- No --> O[Evaluate four F/T Node combinations]
+    O --> D[Run Dijkstra for Node pair]
+    D --> T[Access + Network + Egress]
+    I --> V[Compare with BMS GIS/Confirmed]
+    T --> V
+    V --> E([Export CSV and HTML map])

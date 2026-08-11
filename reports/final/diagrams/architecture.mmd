@@ -1,0 +1,14 @@
+flowchart LR
+    A[BMS Raw CSV] --> B[load_data.py]
+    C[KTDB Node/Link Shapefile] --> B
+    B --> D[main.py Experiment Orchestration]
+    D --> E[matcher.py Link Matching and Projection]
+    D --> F[graph_builder.py NetworkX Graph]
+    E --> G[shortest_path.py Distance Calculation]
+    F --> G
+    G --> H[distance_comparison.py BMS Comparison]
+    G --> I[path_export.py Selected Path Links]
+    G --> J[map_visualizer.py Folium Map]
+    H --> K[CSV Results]
+    I --> K
+    J --> L[HTML Map]

@@ -1,0 +1,4 @@
+﻿gap_path_order,source_node,target_node,directed_path_length_m,directed_link_count,directed_link_ids,directed_visited_nodes,undirected_path_length_m,undirected_link_count,undirected_link_ids,undirected_visited_nodes
+72,2260001702,2260094600,,0,,1,,0,,2
+133,2250011002,2250002902,,0,,9,,0,,18
+227,2250002901,2250121600,,0,,9,,0,,14

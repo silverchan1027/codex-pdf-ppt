@@ -1,0 +1,9 @@
+{
+  "doctor_csv_link_rows": 687934,
+  "doctor_csv_unique_link_ids": 687934,
+  "full_shp_links_in_route_1km_bbox": 2061,
+  "full_shp_bbox_links_in_doctor_csv": 916,
+  "gap_count": 5,
+  "internal_gaps_with_directed_path": 3,
+  "internal_gaps_with_undirected_path": 3
+}

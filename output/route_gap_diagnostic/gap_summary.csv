@@ -1,0 +1,4 @@
+﻿leg_order,from_stop,to_stop,official_shape_m,nearest_full_shp_links,nearest_sample_max_distance_m,nearest_sample_p95_distance_m,ordered_link_node_breaks,current_candidate_links,nearest_links_missing_from_current
+1,오봉산마을,고천동주민센터,508.3574808461979,12,154.588815099671,144.50735136108256,6,30,1
+11,오봉산마을,의왕보건소.의왕경찰서,236.84798380339367,4,154.588815099671,150.50435349278146,2,5,1
+55,의왕소방서.원효솔거아파트,오봉산마을,252.58059799391384,6,140.64687033540653,130.32004226189036,4,8,0

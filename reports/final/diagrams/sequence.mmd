@@ -1,0 +1,19 @@
+sequenceDiagram
+    participant Main
+    participant Loader
+    participant Matcher
+    participant Graph
+    participant Path
+    participant Compare
+    Main->>Loader: load_bms_data(), load_ktdb_data()
+    Loader-->>Main: BMS DataFrames, KTDB GeoDataFrames
+    Main->>Matcher: find_nearest_link()
+    Matcher-->>Main: nearest_link_df
+    Main->>Matcher: assign_link_projection()
+    Matcher-->>Main: projected_stop_df
+    Main->>Graph: build_graph(link_gdf)
+    Graph-->>Main: NetworkX DiGraph
+    Main->>Path: calculate_projected_shortest_paths()
+    Path-->>Main: projected_distance_result
+    Main->>Compare: compare_bms_ktdb_distances()
+    Compare-->>Main: CSV comparison

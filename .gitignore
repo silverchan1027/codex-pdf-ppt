@@ -1,0 +1,10 @@
+.DS_Store
+**/.DS_Store
+.pytest_cache/
+__pycache__/
+*.py[cod]
+tmp/
+tmp_*.py
+
+# The calculator is maintained and pushed as its own Git repository.
+external/

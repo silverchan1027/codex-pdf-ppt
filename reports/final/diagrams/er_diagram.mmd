@@ -1,0 +1,10 @@
+erDiagram
+    ROUTE ||--o{ ROUTE_STOP_SEQUENCE : contains
+    BUS_STOP ||--o{ ROUTE_STOP_SEQUENCE : appears_in
+    BUS_STOP ||--o{ MATCHED_LINK : matched_to
+    KTDB_LINK ||--o{ MATCHED_LINK : nearest
+    KTDB_NODE ||--o{ KTDB_LINK : F_NODE
+    KTDB_NODE ||--o{ KTDB_LINK : T_NODE
+    MATCHED_LINK ||--|| PROJECTION_POINT : creates
+    PROJECTION_POINT ||--o{ DISTANCE_RESULT : endpoint
+    DISTANCE_RESULT ||--o{ DISTANCE_COMPARISON : compared_with

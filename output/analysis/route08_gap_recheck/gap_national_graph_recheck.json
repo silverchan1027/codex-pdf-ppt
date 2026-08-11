@@ -1,0 +1,44 @@
+{
+  "current_csv_links": 687934,
+  "results": [
+    {
+      "gap_path_order": 72,
+      "source_node": "2260001702",
+      "target_node": "2260094600",
+      "directed_path_length_m": null,
+      "directed_link_count": 0,
+      "directed_link_ids": "",
+      "directed_visited_nodes": 1,
+      "undirected_path_length_m": null,
+      "undirected_link_count": 0,
+      "undirected_link_ids": "",
+      "undirected_visited_nodes": 2
+    },
+    {
+      "gap_path_order": 133,
+      "source_node": "2250011002",
+      "target_node": "2250002902",
+      "directed_path_length_m": null,
+      "directed_link_count": 0,
+      "directed_link_ids": "",
+      "directed_visited_nodes": 9,
+      "undirected_path_length_m": null,
+      "undirected_link_count": 0,
+      "undirected_link_ids": "",
+      "undirected_visited_nodes": 18
+    },
+    {
+      "gap_path_order": 227,
+      "source_node": "2250002901",
+      "target_node": "2250121600",
+      "directed_path_length_m": null,
+      "directed_link_count": 0,
+      "directed_link_ids": "",
+      "directed_visited_nodes": 9,
+      "undirected_path_length_m": null,
+      "undirected_link_count": 0,
+      "undirected_link_ids": "",
+      "undirected_visited_nodes": 14
+    }
+  ]
+}

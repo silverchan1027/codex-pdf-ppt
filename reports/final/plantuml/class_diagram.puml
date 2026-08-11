@@ -1,0 +1,48 @@
+@startuml
+title Distance Engine Domain Class Diagram
+class BusStop {
+  station_id
+  name
+  x
+  y
+}
+class RoadLink {
+  link_id
+  f_node
+  t_node
+  length
+  geometry
+}
+class ProjectionPoint {
+  x
+  y
+  ratio
+  distance_to_f
+  distance_to_t
+}
+class RepresentativeNode {
+  node_id
+  node_type
+  distance_from_stop
+}
+class DistanceEngine {
+  find_nearest_link()
+  assign_projection()
+  calculate_shortest_path()
+}
+class DistanceResult {
+  access_distance
+  network_distance
+  egress_distance
+  total_distance
+}
+class DistanceReference {
+  bms_gis_distance
+  bms_confirmed_distance
+}
+BusStop --> RoadLink : matched to
+RoadLink --> ProjectionPoint : projected on
+BusStop --> RepresentativeNode : legacy mapping
+DistanceEngine --> DistanceResult : produces
+DistanceResult --> DistanceReference : compared with
+@enduml
